@@ -1,0 +1,12 @@
+# Distant Supervision for category extraction via Piecewise Convolution Neural Network (PCNN) using PyTorch
+
+## What is Distant Supervision?
+* Distant Supervision is a technique which employs the use of weakly labeled training dataset. Most of the machine learning architecture is trained via supervised learning technique. This technique requires the availability of large quantity of labeled dataset to ensure good accuracy, precision, and recall score. Such an approach is not only expensive in terms of time and money if the dataset is absent, but also the absence of large dataset with correctly labeled classes can yield poorly trained model.
+* Distant supervision alleviates the issue of having good quality dataset by using the limited amount of labeled data. 
+
+## How does the Distant Supervision works?
+* In distant supervision, the machine trains itself on a small amount of dataset and generates examples presumed to be correct for retraining. After several iterations, the machine learns itself owing to the yield of large training example. The performance of the machine though depends on the number of instances classified incorrectly.
+
+## What is category extraction?
+* Using distant supervision technique, we can train machine to automatically detect categories by providing few labeled examples. For example,
+       * adaojas;jd 
