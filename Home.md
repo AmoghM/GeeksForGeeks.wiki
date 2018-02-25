@@ -20,4 +20,9 @@ In the above examples, we feed the machine with such labeled data to detect the 
 PCNN is a variant of Convolution Neural Network where instead of having one pooling layer on the entire feature map, we use three pooling layer by inherently breaking the sentence into three parts across the position of entities in it. The internal context includes the characters inside the two entities, and the external context involves the characters around the two entities [[1]](http://www.emnlp2015.org/proceedings/EMNLP/pdf/EMNLP203.pdf).
 
 ### PCNN Architecture-
-![](http://tinypic.com/r/jh57v7/9)
+![](http://i67.tinypic.com/jh57v7.png)
+
+(_source_: _[Zeng, Daojian, et al. "Distant supervision for relation extraction via piecewise convolutional neural networks.](http://www.emnlp2015.org/proceedings/EMNLP/pdf/EMNLP203.pdf)_)
+
+### PCNN Diagramatic implementation using PyTorch
+![](http://i65.tinypic.com/6dth0g.jpg)
